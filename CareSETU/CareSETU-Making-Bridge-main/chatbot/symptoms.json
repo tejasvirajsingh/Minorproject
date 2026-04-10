@@ -1,0 +1,238 @@
+{
+  "symptoms": {
+    "headache": {
+      "specialization": "General Physician",
+      "severity": "low",
+      "followUp": "How long have you had the headache?",
+      "related": ["fever", "nausea", "vision problems"]
+    },
+    "fever": {
+      "specialization": "General Physician",
+      "severity": "low",
+      "followUp": "What is your approximate temperature? Do you have any other symptoms?",
+      "related": ["headache", "body aches", "cold", "cough"]
+    },
+    "chest pain": {
+      "specialization": "Cardiologist",
+      "severity": "high",
+      "emergency": true,
+      "followUp": "Is the pain sharp or dull? Are you also experiencing shortness of breath or sweating?",
+      "related": ["shortness of breath", "sweating", "arm pain"]
+    },
+    "breathing difficulty": {
+      "specialization": "Pulmonologist",
+      "severity": "high",
+      "emergency": true,
+      "followUp": "How long have you been experiencing this? Do you have asthma or any respiratory condition?",
+      "related": ["chest pain", "wheezing", "cough"]
+    },
+    "stomach pain": {
+      "specialization": "Gastroenterologist",
+      "severity": "medium",
+      "followUp": "Where exactly is the pain? Is it constant or comes and goes?",
+      "related": ["nausea", "vomiting", "diarrhea", "acidity"]
+    },
+    "skin rash": {
+      "specialization": "Dermatologist",
+      "severity": "low",
+      "followUp": "Is the rash itchy? How long have you had it?",
+      "related": ["itching", "redness", "swelling"]
+    },
+    "back pain": {
+      "specialization": "Orthopedic",
+      "severity": "medium",
+      "followUp": "Is the pain in your upper or lower back? Did it start after any physical activity?",
+      "related": ["neck pain", "numbness", "stiffness"]
+    },
+    "tooth pain": {
+      "specialization": "Dentist",
+      "severity": "medium",
+      "followUp": "Is the pain constant or triggered by hot/cold food? Are your gums swollen?",
+      "related": ["gum bleeding", "swelling", "sensitivity"]
+    },
+    "eye pain": {
+      "specialization": "Ophthalmologist",
+      "severity": "medium",
+      "followUp": "Are you experiencing any vision changes or redness?",
+      "related": ["vision problems", "redness", "watering"]
+    },
+    "ear pain": {
+      "specialization": "ENT Specialist",
+      "severity": "medium",
+      "followUp": "Is there any discharge from the ear? Do you have difficulty hearing?",
+      "related": ["hearing loss", "ringing", "discharge"]
+    },
+    "joint pain": {
+      "specialization": "Orthopedic",
+      "severity": "medium",
+      "followUp": "Which joints are affected? Is there any swelling or stiffness?",
+      "related": ["swelling", "stiffness", "difficulty walking"]
+    },
+    "anxiety": {
+      "specialization": "Psychiatrist",
+      "severity": "medium",
+      "followUp": "How long have you been feeling anxious? Is it affecting your daily activities?",
+      "related": ["insomnia", "panic attacks", "depression"]
+    },
+    "depression": {
+      "specialization": "Psychiatrist",
+      "severity": "medium",
+      "followUp": "How long have you been feeling this way? Have you talked to anyone about it?",
+      "related": ["anxiety", "insomnia", "loss of appetite"]
+    },
+    "cough": {
+      "specialization": "General Physician",
+      "severity": "low",
+      "followUp": "Is it a dry cough or are you coughing up mucus? How long have you had it?",
+      "related": ["cold", "fever", "sore throat"]
+    },
+    "cold": {
+      "specialization": "General Physician",
+      "severity": "low",
+      "followUp": "Do you also have a sore throat or runny nose?",
+      "related": ["cough", "fever", "sneezing"]
+    },
+    "urinary problems": {
+      "specialization": "Urologist",
+      "severity": "medium",
+      "followUp": "Are you experiencing pain during urination or increased frequency?",
+      "related": ["burning sensation", "frequent urination", "blood in urine"]
+    },
+    "pregnancy": {
+      "specialization": "Gynecologist",
+      "severity": "medium",
+      "followUp": "How far along are you? Are you experiencing any unusual symptoms?",
+      "related": ["nausea", "fatigue", "spotting"]
+    },
+    "child fever": {
+      "specialization": "Pediatrician",
+      "severity": "medium",
+      "followUp": "How old is the child? What is their temperature?",
+      "related": ["vomiting", "rash", "crying"]
+    },
+    "allergic reaction": {
+      "specialization": "General Physician",
+      "severity": "medium",
+      "followUp": "What are you allergic to? Is there any swelling or difficulty breathing?",
+      "related": ["swelling", "rash", "itching", "breathing difficulty"]
+    },
+    "severe bleeding": {
+      "specialization": "Emergency Medicine",
+      "severity": "critical",
+      "emergency": true,
+      "followUp": "",
+      "related": []
+    },
+    "unconscious": {
+      "specialization": "Emergency Medicine",
+      "severity": "critical",
+      "emergency": true,
+      "followUp": "",
+      "related": []
+    },
+    "seizure": {
+      "specialization": "Neurologist",
+      "severity": "critical",
+      "emergency": true,
+      "followUp": "",
+      "related": ["unconscious", "convulsions"]
+    },
+    "accident": {
+      "specialization": "Emergency Medicine",
+      "severity": "critical",
+      "emergency": true,
+      "followUp": "",
+      "related": []
+    },
+    "heart attack": {
+      "specialization": "Cardiologist",
+      "severity": "critical",
+      "emergency": true,
+      "followUp": "",
+      "related": ["chest pain", "arm pain", "sweating"]
+    },
+    "stroke": {
+      "specialization": "Neurologist",
+      "severity": "critical",
+      "emergency": true,
+      "followUp": "",
+      "related": ["numbness", "speech difficulty", "confusion"]
+    },
+    "poisoning": {
+      "specialization": "Emergency Medicine",
+      "severity": "critical",
+      "emergency": true,
+      "followUp": "",
+      "related": ["vomiting", "unconscious"]
+    },
+    "burn": {
+      "specialization": "Emergency Medicine",
+      "severity": "high",
+      "emergency": true,
+      "followUp": "",
+      "related": []
+    },
+    "fracture": {
+      "specialization": "Orthopedic",
+      "severity": "high",
+      "followUp": "Where is the fracture? Can you move the affected area?",
+      "related": ["swelling", "pain", "deformity"]
+    },
+    "diabetes": {
+      "specialization": "Endocrinologist",
+      "severity": "medium",
+      "followUp": "Are you already diagnosed? What are your current sugar levels?",
+      "related": ["frequent urination", "thirst", "fatigue"]
+    },
+    "blood pressure": {
+      "specialization": "Cardiologist",
+      "severity": "medium",
+      "followUp": "Is your blood pressure high or low? What was your last reading?",
+      "related": ["headache", "dizziness", "chest pain"]
+    },
+    "dizziness": {
+      "specialization": "General Physician",
+      "severity": "medium",
+      "followUp": "Are you also experiencing nausea or hearing changes?",
+      "related": ["nausea", "headache", "vertigo"]
+    },
+    "nausea": {
+      "specialization": "General Physician",
+      "severity": "low",
+      "followUp": "How long have you been feeling nauseous? Any vomiting?",
+      "related": ["vomiting", "stomach pain", "diarrhea"]
+    },
+    "vomiting": {
+      "specialization": "General Physician",
+      "severity": "medium",
+      "followUp": "How many times have you vomited? Is there any blood?",
+      "related": ["nausea", "stomach pain", "dehydration"]
+    }
+  },
+  "emergencyKeywords": [
+    "chest pain", "can't breathe", "cannot breathe", "breathing difficulty",
+    "heart attack", "severe bleeding", "unconscious", "not breathing",
+    "seizure", "stroke", "accident", "poisoning", "burn", "choking",
+    "collapsed", "fainted", "convulsion", "anaphylaxis", "suicide",
+    "overdose", "severe pain", "heavy bleeding", "not responding",
+    "cardiac arrest", "head injury", "drowning", "electrocution"
+  ],
+  "specializations": {
+    "General Physician": { "icon": "🩺", "description": "General health checkups and common illnesses" },
+    "Cardiologist": { "icon": "❤️", "description": "Heart and cardiovascular conditions" },
+    "Pulmonologist": { "icon": "🫁", "description": "Lung and respiratory conditions" },
+    "Gastroenterologist": { "icon": "🏥", "description": "Digestive system disorders" },
+    "Dermatologist": { "icon": "🧴", "description": "Skin, hair, and nail conditions" },
+    "Orthopedic": { "icon": "🦴", "description": "Bone, joint, and muscle problems" },
+    "Dentist": { "icon": "🦷", "description": "Dental and oral health" },
+    "Ophthalmologist": { "icon": "👁️", "description": "Eye care and vision" },
+    "ENT Specialist": { "icon": "👂", "description": "Ear, nose, and throat conditions" },
+    "Psychiatrist": { "icon": "🧠", "description": "Mental health and behavioral disorders" },
+    "Urologist": { "icon": "💧", "description": "Urinary tract and kidney issues" },
+    "Gynecologist": { "icon": "👩‍⚕️", "description": "Women's health and pregnancy" },
+    "Pediatrician": { "icon": "👶", "description": "Children's health" },
+    "Neurologist": { "icon": "🧠", "description": "Nervous system disorders" },
+    "Endocrinologist": { "icon": "⚡", "description": "Hormonal and metabolic disorders" },
+    "Emergency Medicine": { "icon": "🚨", "description": "Emergency and critical care" }
+  }
+}
