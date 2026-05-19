@@ -69,11 +69,6 @@ The app will be available at `http://localhost:3000`
 
 ## 🌐 Deployment
 
-### Deploy on Render / Railway / Heroku
-1. Push code to GitHub
-2. Connect your repo to [Render](https://render.com) / [Railway](https://railway.app)
-3. Set the environment variables listed in `.env.example` in your deployment platform's dashboard
-4. Set the start command to `npm start`
 
 ## 📁 Project Structure
 ```
